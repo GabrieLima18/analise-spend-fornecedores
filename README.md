@@ -4,6 +4,8 @@ Análise de 714 pedidos de compra de 5 fornecedores (jan/2022 a jan/2024), feita
 
 **Pergunta de negócio:** onde a empresa gasta mais, com quais fornecedores, e quais fornecedores entregam pior em qualidade e aderência à política de compras?
 
+**Ferramentas:** Python (pandas), Power BI, Kaggle e GitHub.
+
 > **Aviso:** a base é simulada. Por isso, o valor do projeto está no método e na forma de ler os números, não nos fornecedores em si.
 
 ## Prévia do dashboard
