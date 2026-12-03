@@ -25,7 +25,7 @@ Versão em PDF: [dashboard/dashboard_compras.pdf](dashboard/dashboard_compras.pd
 | Pedidos fora da política | 17,6% |
 
 - **Spend pulverizado:** cada fornecedor responde por entre 16,9% e 22,0% do spend. Nenhum tem dependência crítica.
-- **Lead time sem diferença relevante:** a média por fornecedor fica entre 10,0 e 11,3 dias.
+- **Lead time sem diferença relevante:** a média por fornecedor fica entre 10 e 11.3 dias.
 - **Delta_Logistics é o ponto de atenção:** 14,5% de defeitos (o melhor fornecedor, Alpha_Inc, tem 2,4%) e 38,7% dos pedidos fora da política (o melhor, Epsilon_Group, tem 2,0%). Também tem o menor saving (7,7%). Ele aparece como o pior nos dois indicadores em todas as cinco categorias.
 - **Beta_Supplies tem o maior saving (8,4%)**, mas o segundo pior índice de defeitos (9,8%) e de pedidos fora da política (24,6%). Olhar só o preço esconderia este problema.
 - **Nenhum fornecedor compensa a qualidade pior com preço melhor.**
