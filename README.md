@@ -1,6 +1,6 @@
 # Spend analysis: performance de fornecedores
 
-Análise de 714 pedidos de compra de 5 fornecedores (jan/2022 a dez/2023), feita em Python (pandas) e apresentada em um dashboard de duas páginas no Power BI.
+Análise de 714 pedidos de compra de 5 fornecedores (jan/2022 a jan/2024), feita em Python (pandas) e apresentada em um dashboard de duas páginas no Power BI.
 
 **Pergunta de negócio:** onde a empresa gasta mais, com quais fornecedores, e quais fornecedores entregam pior em qualidade e aderência à política de compras?
 
@@ -8,11 +8,11 @@ Análise de 714 pedidos de compra de 5 fornecedores (jan/2022 a dez/2023), feita
 
 ## Prévia do dashboard
 
-![Página 1: performance de fornecedores](imagens/pagina1_performance.png)
+![Página 1: performance de fornecedores](pagina1_performance.png)
 
-![Página 2: evolução e detalhes](imagens/pagina2_evolucao.png)
+![Página 2: evolução e detalhes](pagina2_evolucao.png)
 
-Versão em PDF: [dashboard/dashboard_compras.pdf](dashboard/dashboard_compras.pdf)
+Versão em PDF: [dashboard_compras.pdf](dashboard_compras.pdf)
 
 ## Principais resultados
 
@@ -39,6 +39,7 @@ Convidar o Delta para uma reunião, apresentando os números do scorecard e fech
 - **Fonte:** [Procurement KPI Analysis Dataset](https://www.kaggle.com/datasets/shahriarkabir/procurement-kpi-analysis-dataset), no Kaggle. 
 - **Tamanho:** 777 pedidos e 11 colunas (PO_ID, Supplier, Order_Date, Delivery_Date, Item_Category, Order_Status, Quantity, Unit_Price, Negotiated_Price, Defective_Units, Compliance).
 - **Período:** jan/2022 a jan/2024. Moeda não informada.
+- Dados originais não incluídos neste repositório
 
 ## Método
 
@@ -82,16 +83,19 @@ Convidar o Delta para uma reunião, apresentando os números do scorecard e fech
 ```
 analise-spend-fornecedores/
 ├── README.md
-├── dashboard/   (arquivo .pbix e PDF do dashboard)
-├── notebook/    (notebook da análise em Python)
-├── data/        (base original e base limpa usada no Power BI)
-└── imagens/     (prints das duas páginas)
+├── data-analytics-compras.ipynb   (notebook da análise em Python)
+├── dashboard_compras.pbix         (dashboard no Power BI)
+├── dashboard_compras.pdf          (dashboard em PDF)
+├── pagina1_performance.png        (print da página 1)
+├── pagina2_evolucao.png           (print da página 2)
+├── compras_limpo.csv              (base limpa usada no Power BI)
+└── resumo_fornecedores.csv        (scorecard por fornecedor)
 ```
 
 ## Como reproduzir
 
-1. Abra o notebook em `notebook/` no Kaggle ou no Jupyter, com o dataset original.
-2. Abra o arquivo `.pbix` em `dashboard/` com o Power BI Desktop (gratuito, para Windows).
+1. Abra `data-analytics-compras.ipynb` no Kaggle ou no Jupyter. O dataset original não está neste repositório: baixe pelo link da seção "Sobre os dados".
+2. Abra `dashboard_compras.pbix` com o Power BI Desktop (gratuito, para Windows)
 3. Se for importar o `compras_limpo.csv` de novo no Power BI, ele usa `;` como separador de colunas e `,` como decimal. Deixe a localidade de importação em Português (Brasil).
 
 ## Próximos passos
@@ -102,6 +106,6 @@ analise-spend-fornecedores/
 
 ## Autor
 
-**[Gabriel Lima Correia da Silva]**, graduado em Administração, com mais de 7 anos em Compras (negociação, homologação de fornecedores e contratos), em transição para Análise de Dados.
+**Gabriel Lima Correia da Silva**, graduado em Administração, com mais de 7 anos em Compras (negociação, homologação de fornecedores e contratos), em transição para Análise de Dados.
 
-[LinkedIn](https://www.linkedin.com/in/gabriel-correia-656a74180) · [E-mail] (gabrielcorreia1806@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/gabriel-correia-656a74180) · [E-mail](mailto:gabrielcorreia1806@gmail.com)
