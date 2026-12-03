@@ -111,3 +111,5 @@ analise-spend-fornecedores/
 **Gabriel Lima Correia da Silva**, graduado em Administração, com mais de 7 anos em Compras (negociação, homologação de fornecedores e contratos), em transição para Análise de Dados.
 
 [LinkedIn](https://www.linkedin.com/in/gabriel-correia-656a74180) · [E-mail](mailto:gabrielcorreia1806@gmail.com)
+
+Este projeto foi desenvolvido como exercício de aprendizado, com apoio do Claude (Anthropic) como assistente de estudo. Executei, conferi e publiquei cada etapa.
